@@ -1,6 +1,6 @@
 # MZmine 3
 
-Copyright (c) 2005-2015 MZmine Development Team 
+### Copyright (c) 2005-2015 MZmine Development Team 
 
 MZmine 3 is an open-source project delivering a software for processing, visualization and analysis of mass spectrometry based molecular profile data. 
 
